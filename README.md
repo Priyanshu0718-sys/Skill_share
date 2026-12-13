@@ -78,8 +78,8 @@ src/
 ### Installation & Local Development
 
 ```bash
-git clone https://github.com/SK031101/Skill_Share-.git
-cd Skill_Share-
+git clone https://github.com/Priyanshu0718-sys/Skill_share.git
+cd Skill_share
 npm install
 npm run dev
 ```
